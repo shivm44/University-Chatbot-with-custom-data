@@ -1,19 +1,17 @@
-# 🎓 GGU CSIT Chatbot
+# 🎓 GGV CSIT Chatbot
 
-A smart, context-aware Helpdesk for **CSIT programs at Guru Ghasidas University (GGU)**.
+A smart, context-aware Helpdesk for **CSIT programs at Guru Ghasidas Vishwavidyalaya (GGV)**.
 Built using **Python**, **NLTK**, and **fuzzy matching**, this chatbot provides detailed academic, faculty, and admission-related information.
 It also saves the chat data in a separate folder by asking the user whether they want to save the data or not.
 It uses Pure python code and currently it has limited data only about the department.
 
-## 🚀 - Ideas to implment later:
+## 🚀 - Ideas to implement later:
 
-  1). Creating webpage for this page.
-  2). Adding to whatsapp
-  3). Adding an free opem source AI api for enabling knowledegble ai chatbot.
-  4). Adding the data to University level.
-  5). Recreating the whole code in a more modular way with OOPs concepts instead of boolean logic.
-  6). Adding a feedback system for users to rate the helpfulness of responses, and using that data to improve the bot over time.
-  7). Recreating the whole .json data file by using binary trees for better data storage and retrieval.
+  1). Expand the chatbot's data to cover the entire university, not just the CSIT department.
+  2). Integrate a free, open-source AI model to turn the bot into a RAG (Retrieval-Augmented Generation) chatbot.
+3). Refactor the code into a more modular, object-oriented design, replacing long if-else chains.
+4). Add a feedback system where users rate responses, and use the ratings to improve the bot.
+5). Explore tree-based data structures for organising and searching the chatbot data.
 
 
 ---
